@@ -50,7 +50,7 @@ Soy un desarrollador de software con sede en **Granada, España**, apasionado po
 
 ¿Tienes un proyecto interesante o simplemente quieres saludar?
 - 📧 Email: [carlosgallardogonzalez14@gmail.com](mailto:carlosgallardogonzalez14@gmail.com)
-- 💼 LinkedIn: [linkedin.com/in/carlos-gallardo-gonzalez](https://linkedin.com/in/carlos-gallardo-gonzalez)
+- 💼 LinkedIn: https://www.linkedin.com/in/carlos-gallardo-gon%C3%A1lez-40b53a30a/
 
 ---
 *Este perfil se actualiza constantemente mientras sigo aprendiendo nuevas formas de transformar datos en conocimiento.*
