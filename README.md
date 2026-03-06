@@ -50,9 +50,7 @@ Desarrollador de software especializado en el diseño e implementación de soluc
 ---
 
 ## 📌 Proyectos Destacados
-
-- **Ecosistema Colaborativo de IA:** Desarrollo integral con Python, React y PostgreSQL bajo metodologías ágiles.
-- **Dashboard de Análisis Financiero (TFG):** Aplicación Full Stack para visualización de datos masivos con Spring Boot y MongoDB.
+(Pineados mas abajo)
 
 ---
 
